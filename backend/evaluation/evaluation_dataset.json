@@ -1,0 +1,1702 @@
+[
+    {
+        "text": "Aadhaar details: 1001 2112 3223.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "UPI address: demo5@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "The account email is user3@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "My telephone number is 9000000005.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "I use user3@example.com for communication.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "I think, today is a beautiful day.",
+        "expected_entities": []
+    },
+    {
+        "text": "The provided PAN is ABCDE1002F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "The Aadhaar ID is 1000 2111 3222.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My registered email is user5@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The registered UPI is demo1@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Email ID: user5@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "I think, the team is working on a new feature.",
+        "expected_entities": []
+    },
+    {
+        "text": "My Aadhaar number is 1003 2114 3225.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My payment ID is demo1@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Please pay me at demo1@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Our team believes, the team is working on a new feature.",
+        "expected_entities": []
+    },
+    {
+        "text": "Please note, we need to improve the application.",
+        "expected_entities": []
+    },
+    {
+        "text": "The account email is user4@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "PAN details: ABCDE1003F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "The PAN card number is ABCDE1003F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "My UPI account is demo1@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "My email address is user2@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "My payment ID is demo5@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Please note, today is a beautiful day.",
+        "expected_entities": []
+    },
+    {
+        "text": "The provided Aadhaar is 1004 2115 3226.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "ID proof number: 1003 2114 3225.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My UPI account is demo2@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Please pay me at demo2@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "My telephone number is 9000000002.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "You can contact me at user1@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The developer said, i completed my coding practice.",
+        "expected_entities": []
+    },
+    {
+        "text": "The Aadhaar ID is 1003 2114 3225.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "The provided PAN is ABCDE1000F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "I use user5@example.com for communication.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Transfer funds using demo2@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Tax ID: ABCDE1001F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Our team believes, today is a beautiful day.",
+        "expected_entities": []
+    },
+    {
+        "text": "Aadhaar details: 1002 2113 3224.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My identity number is 1000 2111 3222.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My work email is user4@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The developer said, today is a beautiful day.",
+        "expected_entities": []
+    },
+    {
+        "text": "I use demo3@oksbi for payments.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Please note, the meeting starts in the afternoon.",
+        "expected_entities": []
+    },
+    {
+        "text": "My registered phone is 9000000004.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "The developer said, artificial intelligence is interesting.",
+        "expected_entities": []
+    },
+    {
+        "text": "My Aadhaar number is 1000 2111 3222.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Please note, the project deadline is tomorrow.",
+        "expected_entities": []
+    },
+    {
+        "text": "PAN details: ABCDE1004F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Please pay me at demo4@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Please call me at 9000000001.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "You can contact me at user2@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "In my opinion, artificial intelligence is interesting.",
+        "expected_entities": []
+    },
+    {
+        "text": "Reach me through user2@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Transfer funds using demo4@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Please verify Aadhaar 1003 2114 3225.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My Aadhaar card number is 1004 2115 3226.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My PAN number is ABCDE1003F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Aadhaar details: 1000 2111 3222.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "In my opinion, i completed my coding practice.",
+        "expected_entities": []
+    },
+    {
+        "text": "My registered PAN is ABCDE1004F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Transfer funds using demo3@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "I use demo4@oksbi for payments.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "My work email is user2@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Please note, i am learning python programming.",
+        "expected_entities": []
+    },
+    {
+        "text": "The registered UPI is demo4@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Send the payment to demo3@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "UPI address: demo2@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "ID proof number: 1002 2113 3224.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "You can reach me on 9000000001.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Please pay me at demo3@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Kindly reply to user3@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "ID proof number: 1001 2112 3223.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "I think, please review the project documentation.",
+        "expected_entities": []
+    },
+    {
+        "text": "Please note, please review the project documentation.",
+        "expected_entities": []
+    },
+    {
+        "text": "The registered UPI is demo3@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "You can contact me at user5@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "ID proof number: 1004 2115 3226.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My alternate number is 9000000005.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "I think, the meeting starts in the afternoon.",
+        "expected_entities": []
+    },
+    {
+        "text": "PAN details: ABCDE1001F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Please note, artificial intelligence is interesting.",
+        "expected_entities": []
+    },
+    {
+        "text": "My PAN number is ABCDE1001F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "PAN details: ABCDE1002F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "My payment ID is demo3@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Aadhaar reference: 1003 2114 3225.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "UPI details: demo1@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "I use user2@example.com for communication.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The developer said, the weather is pleasant today.",
+        "expected_entities": []
+    },
+    {
+        "text": "In my opinion, the team is working on a new feature.",
+        "expected_entities": []
+    },
+    {
+        "text": "You can reach me on 9000000002.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "I entered PAN as ABCDE1002F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Our team believes, artificial intelligence is interesting.",
+        "expected_entities": []
+    },
+    {
+        "text": "Please pay me at demo5@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "My telephone number is 9000000001.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "My contact number is 9000000002.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "My Aadhaar card number is 1003 2114 3225.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Contact me using 9000000002.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "I use demo2@oksbi for payments.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "My telephone number is 9000000004.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Please verify PAN ABCDE1001F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "My alternate number is 9000000002.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Send the payment to demo1@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "UPI details: demo3@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "PAN reference: ABCDE1000F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Call this number: 9000000003.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Aadhaar reference: 1001 2112 3223.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "I use user4@example.com for communication.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Email ID: user2@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "My registered phone is 9000000001.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Mobile number: 9000000001.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Phone details are 9000000005.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "The Aadhaar ID is 1004 2115 3226.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "The registered UPI is demo2@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "The provided PAN is ABCDE1001F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "My PAN number is ABCDE1004F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "I think, i completed my coding practice.",
+        "expected_entities": []
+    },
+    {
+        "text": "My UPI ID is demo5@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "My Aadhaar number is 1004 2115 3226.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Send the payment to demo5@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "I think, the project deadline is tomorrow.",
+        "expected_entities": []
+    },
+    {
+        "text": "The Aadhaar ID is 1002 2113 3224.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Please send the report to user1@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The Aadhaar ID is 1001 2112 3223.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My registered phone is 9000000003.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Please note, i completed my coding practice.",
+        "expected_entities": []
+    },
+    {
+        "text": "I use user1@example.com for communication.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "You can contact me at user3@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Mobile number: 9000000002.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Call this number: 9000000004.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "I entered PAN as ABCDE1003F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "My payment ID is demo4@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "My email address is user5@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Please note, the team is working on a new feature.",
+        "expected_entities": []
+    },
+    {
+        "text": "Phone details are 9000000003.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "In my opinion, today is a beautiful day.",
+        "expected_entities": []
+    },
+    {
+        "text": "My UPI account is demo5@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "I use demo5@oksbi for payments.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "My alternate number is 9000000001.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "The PAN card number is ABCDE1000F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "My contact number is 9000000001.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "I think, i am learning python programming.",
+        "expected_entities": []
+    },
+    {
+        "text": "Call this number: 9000000002.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Reach me through user3@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "I entered Aadhaar as 1004 2115 3226.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My work email is user1@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "I entered Aadhaar as 1003 2114 3225.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My UPI account is demo3@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "My email address is user1@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "UPI address: demo4@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "My tax identification is ABCDE1003F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Please note, the weather is pleasant today.",
+        "expected_entities": []
+    },
+    {
+        "text": "Call this number: 9000000001.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Transfer funds using demo1@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "My telephone number is 9000000003.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "My UPI ID is demo2@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Tax ID: ABCDE1004F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Reach me through user5@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "My email address is user3@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The provided Aadhaar is 1001 2112 3223.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Mobile number: 9000000005.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Our team believes, the project deadline is tomorrow.",
+        "expected_entities": []
+    },
+    {
+        "text": "I think, the weather is pleasant today.",
+        "expected_entities": []
+    },
+    {
+        "text": "My tax identification is ABCDE1001F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "In my opinion, please review the project documentation.",
+        "expected_entities": []
+    },
+    {
+        "text": "My alternate number is 9000000004.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "My UPI ID is demo1@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "My PAN number is ABCDE1002F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Aadhaar details: 1003 2114 3225.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Our team believes, i am learning python programming.",
+        "expected_entities": []
+    },
+    {
+        "text": "Please verify PAN ABCDE1000F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "The account email is user5@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Reach me through user4@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The developer said, the team is working on a new feature.",
+        "expected_entities": []
+    },
+    {
+        "text": "Email ID: user4@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "I entered Aadhaar as 1001 2112 3223.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "ID proof number: 1000 2111 3222.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My registered PAN is ABCDE1002F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "UPI details: demo2@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Contact me using 9000000003.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "My UPI ID is demo3@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Tax ID: ABCDE1002F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Aadhaar details: 1004 2115 3226.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Aadhaar reference: 1004 2115 3226.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My registered PAN is ABCDE1003F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "My Aadhaar card number is 1002 2113 3224.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "The provided Aadhaar is 1003 2114 3225.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "In my opinion, i am learning python programming.",
+        "expected_entities": []
+    },
+    {
+        "text": "The account email is user1@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "You can reach me on 9000000003.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "The account email is user2@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "My identity number is 1002 2113 3224.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Please verify PAN ABCDE1004F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Our team believes, i completed my coding practice.",
+        "expected_entities": []
+    },
+    {
+        "text": "I entered Aadhaar as 1002 2113 3224.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My tax identification is ABCDE1002F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "PAN reference: ABCDE1004F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "My UPI ID is demo4@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "In my opinion, the project deadline is tomorrow.",
+        "expected_entities": []
+    },
+    {
+        "text": "Aadhaar reference: 1000 2111 3222.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My contact number is 9000000005.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "In my opinion, the weather is pleasant today.",
+        "expected_entities": []
+    },
+    {
+        "text": "The developer said, the meeting starts in the afternoon.",
+        "expected_entities": []
+    },
+    {
+        "text": "My Aadhaar number is 1002 2113 3224.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Phone details are 9000000001.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "You can contact me at user4@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "My UPI account is demo4@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Please send the report to user5@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "PAN reference: ABCDE1003F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "PAN reference: ABCDE1001F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Phone details are 9000000004.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "I entered PAN as ABCDE1000F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Please call me at 9000000002.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Our team believes, please review the project documentation.",
+        "expected_entities": []
+    },
+    {
+        "text": "The developer said, the project deadline is tomorrow.",
+        "expected_entities": []
+    },
+    {
+        "text": "Please verify PAN ABCDE1003F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "You can reach me on 9000000005.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "I use demo1@oksbi for payments.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "My identity number is 1003 2114 3225.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Transfer funds using demo5@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Mobile number: 9000000003.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "My registered PAN is ABCDE1001F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "My Aadhaar card number is 1001 2112 3223.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Kindly reply to user4@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "UPI address: demo3@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "PAN details: ABCDE1000F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "My registered email is user4@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "My tax identification is ABCDE1000F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "The developer said, please review the project documentation.",
+        "expected_entities": []
+    },
+    {
+        "text": "I entered PAN as ABCDE1004F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "You can reach me on 9000000004.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "The PAN card number is ABCDE1001F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "My contact number is 9000000004.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Contact me using 9000000001.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Contact me using 9000000005.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Kindly reply to user2@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Contact me using 9000000004.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "UPI details: demo4@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Please verify PAN ABCDE1002F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "My identity number is 1001 2112 3223.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "In my opinion, we need to improve the application.",
+        "expected_entities": []
+    },
+    {
+        "text": "My alternate number is 9000000003.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Reach me through user1@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "My payment ID is demo2@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Please call me at 9000000005.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Send the payment to demo4@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Email ID: user1@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "My registered phone is 9000000005.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "PAN reference: ABCDE1002F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Please call me at 9000000004.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "My tax identification is ABCDE1004F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Please send the report to user2@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "My registered email is user3@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Tax ID: ABCDE1000F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "I think, artificial intelligence is interesting.",
+        "expected_entities": []
+    },
+    {
+        "text": "Aadhaar reference: 1002 2113 3224.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My registered PAN is ABCDE1000F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "My PAN number is ABCDE1000F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Kindly reply to user1@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The provided PAN is ABCDE1003F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Mobile number: 9000000004.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "UPI address: demo1@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Email ID: user3@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "My Aadhaar card number is 1000 2111 3222.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "I entered PAN as ABCDE1001F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Tax ID: ABCDE1003F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "My work email is user5@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The provided PAN is ABCDE1004F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Our team believes, the weather is pleasant today.",
+        "expected_entities": []
+    },
+    {
+        "text": "The developer said, we need to improve the application.",
+        "expected_entities": []
+    },
+    {
+        "text": "The PAN card number is ABCDE1002F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Please verify Aadhaar 1000 2111 3222.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Call this number: 9000000005.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Our team believes, the meeting starts in the afternoon.",
+        "expected_entities": []
+    },
+    {
+        "text": "The PAN card number is ABCDE1004F.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "I think, we need to improve the application.",
+        "expected_entities": []
+    },
+    {
+        "text": "Phone details are 9000000002.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "My email address is user4@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The provided Aadhaar is 1002 2113 3224.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "The registered UPI is demo5@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Please verify Aadhaar 1002 2113 3224.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "UPI details: demo5@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Our team believes, we need to improve the application.",
+        "expected_entities": []
+    },
+    {
+        "text": "My Aadhaar number is 1001 2112 3223.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Please send the report to user4@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The developer said, i am learning python programming.",
+        "expected_entities": []
+    },
+    {
+        "text": "My identity number is 1004 2115 3226.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Please verify Aadhaar 1001 2112 3223.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "My work email is user3@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "My registered email is user1@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "My registered email is user2@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Send the payment to demo2@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Kindly reply to user5@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "In my opinion, the meeting starts in the afternoon.",
+        "expected_entities": []
+    },
+    {
+        "text": "My contact number is 9000000003.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "My registered phone is 9000000002.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Please verify Aadhaar 1004 2115 3226.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "I entered Aadhaar as 1000 2111 3222.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "The provided Aadhaar is 1000 2111 3222.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Please send the report to user3@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Please call me at 9000000003.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    }
+]
