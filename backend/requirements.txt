@@ -6,3 +6,5 @@ spacy
 fastapi
 uvicorn
 pydantic
+pytest
+httpx
