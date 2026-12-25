@@ -1,0 +1,8 @@
+presidio-analyzer
+presidio-anonymizer
+transformers
+torch
+spacy
+fastapi
+uvicorn
+pydantic
