@@ -8,3 +8,6 @@ uvicorn
 pydantic
 pytest
 httpx
+SQLAlchemy
+psycopg2-binary
+python-dotenv

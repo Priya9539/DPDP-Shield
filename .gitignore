@@ -8,3 +8,10 @@ __pycache__/
 .pytest_cache/
 *.log
 backend/dpdp_shield_ner_final/
+# Environment variables and secrets
+.env
+backend/.env
+
+# Python virtual environments
+venv/
+backend/venv/
