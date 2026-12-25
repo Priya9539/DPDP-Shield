@@ -7,3 +7,4 @@ __pycache__/
 .vscode/
 .pytest_cache/
 *.log
+backend/dpdp_shield_ner_final/

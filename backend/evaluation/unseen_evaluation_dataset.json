@@ -1,0 +1,682 @@
+[
+    {
+        "text": "Aadhaar details submitted: 2345 6789 1234.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "The identity number on file is Aadhaar 3456 7890 2345.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Please validate the Aadhaar value 4567 8901 3456.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Customer identity record contains 5678 9012 4567 as Aadhaar.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Aadhaar verification is pending for 6789 0123 5678.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "The Aadhaar number entered was 7890 1234 6789.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Identity document Aadhaar: 8901 2345 7890.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Aadhaar record updated with number 9012 3456 8901.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "The applicant shared Aadhaar 1122 3344 5566.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Check the Aadhaar identifier 2233 4455 6677.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Aadhaar information received: 3344 5566 7788.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "The Aadhaar field contains 4455 6677 8899.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "For identity validation use Aadhaar 5566 7788 9900.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Aadhaar reference number is 6677 8899 0011.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "The submitted Aadhaar is 7788 9900 1122.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Please review Aadhaar number 8899 0011 2233.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "The user's Aadhaar entry is 9900 1122 3344.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Aadhaar details recorded as 1234 5678 9012.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Identity check requested for Aadhaar 1357 2468 9012.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "Aadhaar number for this record: 2468 1357 9023.",
+        "expected_entities": [
+            "AADHAAR"
+        ]
+    },
+    {
+        "text": "PAN details: BCDEF2345G.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "The tax identifier provided is CDEFG3456H.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Applicant PAN number is DEFGH4567J.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Please verify PAN EFGHI5678K.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Tax record contains PAN FGHIJ6789L.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "PAN card reference: GHIJK7890M.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "The PAN field was filled with HIJKL8901N.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "PAN submitted for validation: IJKLM9012P.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "The user's tax ID is JKLMN1234Q.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "PAN information received as KLMNO2345R.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Check this PAN entry: LMNOP3456S.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "The registered PAN is MNOPQ4567T.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Tax identification number NOPQR5678U was entered.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "PAN record updated to OPQRS6789V.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Please review the PAN value PQRST7890W.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "The customer shared PAN QRSTU8901X.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "PAN identifier on the form: RSTUV9012Y.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Tax verification requested for PAN STUVW1234Z.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "The submitted tax number is TUVWX2345A.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "PAN details recorded: UVWXY3456B.",
+        "expected_entities": [
+            "PAN"
+        ]
+    },
+    {
+        "text": "Payment handle registered as alex45@okaxis.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Transfer destination UPI ID: neha77@ybl.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "The recipient's UPI address is rohan22@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Please validate this payment ID maya18@okhdfcbank.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "UPI account handle provided: dev90@paytm.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Send the funds to riya56@upi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "The payment form contains sam31@okicici.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "UPI identifier recorded as tara62@ibl.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Customer payment address: arun84@axl.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "The linked UPI ID is isha29@okaxis.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Payment reference handle kabir15@ybl was submitted.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "UPI details received: meera73@oksbi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Use this UPI address for the transaction: jay48@paytm.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "The user's payment handle is nina67@upi.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "UPI field value: om52@okhdfcbank.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Please check the payment ID sara39@okicici.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Recipient handle entered was adi26@ibl.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "The bank transfer UPI ID is kiya81@axl.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "UPI registration details: viv44@okaxis.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "The submitted payment address is zoya93@ybl.",
+        "expected_entities": [
+            "UPI"
+        ]
+    },
+    {
+        "text": "Contact number entered: 9123456701.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Reach the account holder at 9234567812.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Telephone details provided are 9345678923.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "The callback number is 9456789034.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Mobile contact recorded as 9567890145.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Please call this number: 9678901256.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Phone field contains 9789012367.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "The user's contact is 9890123478.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Customer telephone number: 9012345678.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Call the registered mobile 9123409876.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Contact details received: 9234508765.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "The support callback number is 9345607654.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Phone number submitted for verification: 9456706543.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "The contact record lists 9567805432.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Mobile number on the form: 9678904321.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "The applicant can be reached at 9789001234.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Telephone number for this profile: 9890012345.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Please verify the phone number 9001122334.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "The provided mobile contact is 9112233445.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Phone details recorded as 9223344556.",
+        "expected_entities": [
+            "PHONE"
+        ]
+    },
+    {
+        "text": "Email address submitted: alex.morgan@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The account email is neha.shah@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Please contact the user via rohan.patel@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Email field contains maya.iyer@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The registered mailbox is dev.kumar@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "User email recorded as riya.singh@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Notification address provided: sam.jones@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The applicant shared email tara.rao@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Email contact details: arun.mehta@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Please validate the address isha.verma@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The profile email is kabir.das@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Mailbox information received: meera.nair@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The customer can be emailed at jay.wilson@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Email identifier entered was nina.kapoor@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The contact email on file is om.bose@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The submitted email address is sara.khan@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Account notification email: adi.mishra@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The user's mailbox is kiya.fern@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Email record updated to viv.roy@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "Please review this email: zoya.ali@example.com.",
+        "expected_entities": [
+            "EMAIL"
+        ]
+    },
+    {
+        "text": "The office meeting begins at nine tomorrow.",
+        "expected_entities": []
+    },
+    {
+        "text": "Please review the quarterly project report.",
+        "expected_entities": []
+    },
+    {
+        "text": "The application interface needs a minor update.",
+        "expected_entities": []
+    },
+    {
+        "text": "Our team completed the first sprint successfully.",
+        "expected_entities": []
+    },
+    {
+        "text": "The server restarted after the scheduled maintenance.",
+        "expected_entities": []
+    },
+    {
+        "text": "The training session will cover software testing.",
+        "expected_entities": []
+    },
+    {
+        "text": "Please upload the presentation before the meeting.",
+        "expected_entities": []
+    },
+    {
+        "text": "The dashboard displays monthly performance trends.",
+        "expected_entities": []
+    },
+    {
+        "text": "The team discussed the deployment schedule.",
+        "expected_entities": []
+    },
+    {
+        "text": "A new feature is planned for the next release.",
+        "expected_entities": []
+    },
+    {
+        "text": "The documentation needs a few improvements.",
+        "expected_entities": []
+    },
+    {
+        "text": "The classroom session starts after lunch.",
+        "expected_entities": []
+    },
+    {
+        "text": "The system processed the latest batch of records.",
+        "expected_entities": []
+    },
+    {
+        "text": "The project deadline was moved to next week.",
+        "expected_entities": []
+    },
+    {
+        "text": "Please check the updated user interface.",
+        "expected_entities": []
+    },
+    {
+        "text": "The application is running in the development environment.",
+        "expected_entities": []
+    },
+    {
+        "text": "The report contains charts and summary statistics.",
+        "expected_entities": []
+    },
+    {
+        "text": "The team will review the test results tomorrow.",
+        "expected_entities": []
+    },
+    {
+        "text": "The software update includes performance improvements.",
+        "expected_entities": []
+    },
+    {
+        "text": "The workshop focuses on responsible AI development.",
+        "expected_entities": []
+    }
+]

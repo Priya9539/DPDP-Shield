@@ -11,9 +11,10 @@ sys.path.insert(0, str(backend_path))
 from app.privacy.detector import PIIDetector
 
 
-# Normalize Presidio entity labels
+# Normalize Presidio and BERT entity labels
 def normalize_entity(entity_type):
     mapping = {
+        # Presidio labels
         "EMAIL_ADDRESS": "EMAIL",
         "PHONE_NUMBER": "PHONE",
         "IN_AADHAAR": "AADHAAR",
@@ -23,6 +24,25 @@ def normalize_entity(entity_type):
         "IN_UPI_ID": "UPI",
         "UPI_ID": "UPI",
         "UPI": "UPI",
+
+        # BERT NER labels
+        "EMAIL": "EMAIL",
+        "TELEPHONENUM": "PHONE",
+        "IDCARDNUM": "AADHAAR",
+        "TAXNUM": "PAN",
+        "GIVENNAME": "PERSON",
+        "SURNAME": "PERSON",
+        "CITY": "LOCATION",
+        "USERNAME": "USERNAME",
+        "ACCOUNTNUM": "ACCOUNT",
+        "CREDITCARDNUMBER": "CREDIT_CARD",
+        "SOCIALNUM": "SOCIAL_SECURITY",
+        "ZIPCODE": "ZIPCODE",
+        "DATEOFBIRTH": "DATE_OF_BIRTH",
+        "STREET": "STREET",
+        "BUILDINGNUM": "BUILDING_NUMBER",
+        "DRIVERLICENSENUM": "DRIVER_LICENSE",
+        "PASSWORD": "PASSWORD",
     }
 
     return mapping.get(entity_type, entity_type)
@@ -35,26 +55,63 @@ with open(dataset_path, "r", encoding="utf-8") as file:
     dataset = json.load(file)
 
 
-# Initialize detector
+# Initialize hybrid detector
 detector = PIIDetector()
 
 # Metrics storage
 metrics = defaultdict(lambda: {"TP": 0, "FP": 0, "FN": 0})
 
-print("Starting evaluation...\n")
+# Store false positives
+person_false_positives = []
+phone_false_positives = []
 
+print("Starting hybrid detector evaluation...\n")
+print(f"Total dataset messages: {len(dataset)}")
+
+
+# Evaluate dataset
 for item in dataset:
     text = item["text"]
-
     expected_entities = set(item["expected_entities"])
 
-    # Run detector
+    # Run hybrid detector
     detected_results = detector.detect(text)
 
     detected_entities = {
         normalize_entity(result.entity_type)
         for result in detected_results
     }
+
+    # Collect false-positive diagnostics
+    for result in detected_results:
+        normalized_type = normalize_entity(result.entity_type)
+        detected_text = text[result.start:result.end]
+
+        if (
+            normalized_type == "PERSON"
+            and "PERSON" not in expected_entities
+        ):
+            person_false_positives.append({
+                "text": text,
+                "detected_text": detected_text,
+                "start": result.start,
+                "end": result.end,
+                "original_entity_type": result.entity_type,
+                "expected_entities": list(expected_entities),
+            })
+
+        if (
+            normalized_type == "PHONE"
+            and "PHONE" not in expected_entities
+        ):
+            phone_false_positives.append({
+                "text": text,
+                "detected_text": detected_text,
+                "start": result.start,
+                "end": result.end,
+                "original_entity_type": result.entity_type,
+                "expected_entities": list(expected_entities),
+            })
 
     # Compare expected and detected categories
     all_entities = expected_entities | detected_entities
@@ -70,8 +127,8 @@ for item in dataset:
             metrics[entity]["FN"] += 1
 
 
-# Display results
-print("--- Evaluation Results ---")
+# Display evaluation results
+print("\n--- Hybrid Evaluation Results ---")
 
 total_tp = 0
 total_fp = 0
@@ -104,7 +161,7 @@ for entity, values in sorted(metrics.items()):
     print(f"F1 Score: {f1:.2%}")
 
 
-# Overall micro metrics
+# Calculate overall micro metrics
 overall_precision = (
     total_tp / (total_tp + total_fp)
     if (total_tp + total_fp)
@@ -132,4 +189,33 @@ print(f"Overall Precision: {overall_precision:.2%}")
 print(f"Overall Recall: {overall_recall:.2%}")
 print(f"Overall F1 Score: {overall_f1:.2%}")
 
-print("\nEvaluation completed!")
+
+# Display PERSON false-positive diagnostics
+print("\n--- PERSON False Positive Diagnostics ---")
+print(f"Total PERSON false positives: {len(person_false_positives)}")
+
+for index, item in enumerate(person_false_positives, start=1):
+    print(f"\nFalse Positive {index}")
+    print(f"Full message: {item['text']}")
+    print(f"Detected PERSON: {item['detected_text']}")
+    print(f"Start: {item['start']}")
+    print(f"End: {item['end']}")
+    print(f"Original entity type: {item['original_entity_type']}")
+    print(f"Expected entities: {item['expected_entities']}")
+
+
+# Display PHONE false-positive diagnostics
+print("\n--- PHONE False Positive Diagnostics ---")
+print(f"Total PHONE false positives: {len(phone_false_positives)}")
+
+for index, item in enumerate(phone_false_positives, start=1):
+    print(f"\nFalse Positive {index}")
+    print(f"Full message: {item['text']}")
+    print(f"Detected PHONE: {item['detected_text']}")
+    print(f"Start: {item['start']}")
+    print(f"End: {item['end']}")
+    print(f"Original entity type: {item['original_entity_type']}")
+    print(f"Expected entities: {item['expected_entities']}")
+
+
+print("\nHybrid evaluation completed!")
