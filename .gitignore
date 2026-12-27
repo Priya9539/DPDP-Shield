@@ -1,17 +1,26 @@
-venv/
-backend/venv/
+# Python cache
 __pycache__/
 *.pyc
-.env
-.env.*
-.vscode/
-.pytest_cache/
-*.log
-backend/dpdp_shield_ner_final/
-# Environment variables and secrets
-.env
-backend/.env
+*.pyo
 
-# Python virtual environments
+# Virtual environments
 venv/
 backend/venv/
+
+# Environment variables and secrets
+.env
+.env.*
+backend/.env
+
+# IDE settings
+.vscode/
+
+# Pytest
+.pytest_cache/
+
+# Logs
+*.log
+security.log.*
+
+# Local NER model
+backend/dpdp_shield_ner_final/

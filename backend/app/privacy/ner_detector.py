@@ -4,7 +4,7 @@ from transformers import pipeline
 
 
 class NERDetector:
-    def __init__(self, model_path="backend/dpdp_shield_ner_final"):
+    def __init__(self, model_path="dpdp_shield_ner_final"):
         self.ner_pipeline = pipeline(
             "token-classification",
             model=model_path,
